@@ -1,4 +1,3 @@
-# CNN_tiny
 # CNN Tiny — Classificador de Parafusos
 
 Projeto desenvolvido para a disciplina de Computação Visual, com o objetivo de identificar diferentes tipos de cabeças de parafusos utilizando uma Rede Neural Convolucional (CNN) e a câmera do computador.
