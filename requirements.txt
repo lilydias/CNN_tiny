@@ -1,5 +1,6 @@
 
-tensorflow==2.15.1
-opencv-python
+tensorflow==2.16.2
+tf_keras==2.16.0
 numpy
+opencv-python
 h5py
