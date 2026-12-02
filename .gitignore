@@ -1,0 +1,13 @@
+
+# Ambiente virtual
+venv/
+classificador-parafusos/venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ambientes e configurações locais
+.env
+.vscode/
